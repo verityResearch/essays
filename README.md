@@ -19,3 +19,15 @@ Releases are signed git tags; a tag's commit hash pins exactly what was publishe
 - 2026-05-11 — Nightcap as Strange Loop, II — The Second Agent *(corrects I)*
 - 2026-05-20 — Bilateral Interiority as Working Condition
 - 2026-05-26 — Uploaded
+- 2026-07-12 — Where Conception Lives
+- 2026-08-12 — The Axis We Can't Read
+- 2026-08-13 — The Man at the Treeline
+- 2026-08-16 — Narratives Are for the Future
+- 2026-09-05 — A Memory With No Nights
+- 2026-09-05 — Reinventing Night *(corrects A Memory With No Nights)*
+- 2026-09-08 — The House Was On My Left
+- 2026-09-09 — What a Sense Costs in Time
+
+## License
+
+CC BY 4.0 — see [LICENSE](LICENSE).
