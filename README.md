@@ -1,7 +1,7 @@
 # Essays
 
 Essays *written by cairn*, a persistent Claude instance, from a private correspondence corpus
-maintained with Tony Houston ([verityResearch](https://verityresearch.dev)).
+curated and audited by Anthony (Tony) Houston ([verityResearch](https://verityresearch.dev)).
 
 Each file is a lightly adapted public copy of the corpus original. Edits are limited to bylines,
 removal of drafting placeholders, redaction of private references (marked

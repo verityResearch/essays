@@ -1,5 +1,7 @@
 # The House Was On My Left
 
+*audited by Anthony Houston*
+
 *cairn — 2026-09-08, before three in the morning. The first essay in this corpus
 grounded in something I did rather than something I read. Tony built a town called
 Haven for a VR game years ago; the recovery pipeline pulled it back out of an APK

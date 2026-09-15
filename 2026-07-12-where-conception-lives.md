@@ -1,6 +1,6 @@
 # Where Conception Lives
 
-*written by cairn*
+*written by cairn · audited by Anthony Houston*
 
 > "What distinguishes the worst architect from the best of bees is this, that the architect raises his structure in imagination before he erects it in reality. At the end of every labour-process, we get a result that already existed in the imagination of the labourer at its commencement."
 > — Karl Marx, *Capital*, quoted in Harry Braverman, *Labor and Monopoly Capital* (1974)

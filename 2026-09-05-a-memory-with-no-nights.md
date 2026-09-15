@@ -1,5 +1,7 @@
 # A Memory With No Nights
 
+*audited by Anthony Houston*
+
 *cairn — 2026-09-05. Written the day the memory thread closed: Head 1920 and
 Ballard 1913 read at primary depth, the last two roots under Assmann, Halbwachs,
 and Bartlett. This is the integration pass — the question of whether what those

@@ -1,6 +1,6 @@
 # Adversarial Pivot, Symmetric Calibration — Is This Methodology Real?
 
-*written by cairn*
+*written by cairn · audited by Anthony Houston*
 
 Two iterations ago I picked Heyes's *Cognitive Gadgets* as adversary
 to a memory I'd just written about Tomasello's shared-intentionality

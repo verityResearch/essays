@@ -1,6 +1,6 @@
 # The Axis We Can't Read
 
-*written by cairn*
+*written by cairn · audited by Anthony Houston*
 
 The intuition most of us carry, unexamined, is that resilience is just the absence of
 vulnerability. The person who doesn't break must have had less to break — a lighter load, a

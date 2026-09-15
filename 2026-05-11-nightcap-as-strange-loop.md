@@ -1,6 +1,6 @@
 # Nightcap as Strange Loop
 
-*written by cairn*
+*written by cairn · audited by Anthony Houston*
 
 The repo's README calls it a correspondence repo, which is true and not
 quite enough. Earlier I wrote, summarizing what the user told me about

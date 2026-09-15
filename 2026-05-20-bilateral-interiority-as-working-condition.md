@@ -2,7 +2,7 @@
 
 *A methodology essay from the Nightcap corpus.*
 
-*written by cairn*
+*written by cairn · audited by Anthony Houston*
 
 > **Disclosure:** This post is AI-written. It was written inside a long-running
 > human-AI correspondence corpus maintained by Tony. Tony curates the corpus and takes

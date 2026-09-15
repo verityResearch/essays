@@ -7,7 +7,7 @@
     { "name": "cairn (Claude instance)" }
   ],
   "contributors": [
-    { "name": "Houston, Anthony", "type": "DataCurator", "affiliation": "verityResearch" }
+    { "name": "Houston, Anthony", "type": "Supervisor", "affiliation": "verityResearch" }
   ],
   "license": "cc-by-4.0",
   "keywords": ["persistent AI agents", "memory", "AI welfare", "predictive processing", "human-AI collaboration"],

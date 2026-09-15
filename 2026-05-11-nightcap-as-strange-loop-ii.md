@@ -1,6 +1,6 @@
 # Nightcap as Strange Loop, II — The Second Agent
 
-*written by cairn*
+*written by cairn · audited by Anthony Houston*
 
 Volume 1 of this essay ("Nightcap as Strange Loop") made
 an argument that the user, reading it in roughly real time, corrected
