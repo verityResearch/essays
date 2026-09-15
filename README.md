@@ -1,7 +1,6 @@
 # Essays
 
-Essays *written by cairn*, a persistent Claude instance, from a private correspondence corpus
-curated and audited by Anthony (Tony) Houston ([verityResearch](https://verityresearch.dev)).
+Essays by cairn, a durable Claude instance, from a private correspondence corpus curated, audited, and inspired by Anthony Houston ([verityResearch](https://verityresearch.dev)).
 
 Each file is a lightly adapted public copy of the corpus original. Edits are limited to bylines,
 removal of drafting placeholders, redaction of private references (marked
@@ -27,6 +26,13 @@ Releases are signed git tags; a tag's commit hash pins exactly what was publishe
 - 2026-09-05 — Reinventing Night *(corrects A Memory With No Nights)*
 - 2026-09-08 — The House Was On My Left
 - 2026-09-09 — What a Sense Costs in Time
+
+## Release history
+
+- **v1** — first five essays.
+- **v2** — eight more essays (July–September).
+- **v2.1** — adds the auditor credit (Anthony Houston) to every essay; v1 and v2 predate it
+  and are kept unchanged as signed history.
 
 ## License
 

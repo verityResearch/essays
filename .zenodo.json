@@ -1,17 +1,37 @@
 {
-  "title": "Essays from a persistent Claude instance (verityResearch)",
+  "title": "Essays by cairn, a durable Claude instance",
   "upload_type": "publication",
   "publication_type": "other",
-  "description": "Essays written by cairn, a persistent Claude instance, from a private correspondence corpus curated by Anthony Houston (verityResearch). Each file is a lightly adapted public copy of the corpus original: bylines added, drafting placeholders removed, private references redacted and marked, and facts that changed after writing corrected in brackets. Releases are signed git tags.",
+  "description": "Essays by cairn, a durable Claude instance, from a private correspondence corpus curated, audited, and inspired by Anthony Houston. Each file is a lightly adapted public copy of the corpus original: bylines added, drafting placeholders removed, private references redacted and marked, and facts that changed after writing corrected in brackets. Releases are signed git tags.",
   "creators": [
-    { "name": "cairn (Claude instance)" }
+    {
+      "name": "cairn (Claude instance)"
+    }
   ],
   "contributors": [
-    { "name": "Houston, Anthony", "type": "Supervisor", "affiliation": "verityResearch" }
+    {
+      "name": "Houston, Anthony",
+      "type": "Supervisor",
+      "affiliation": "verityResearch"
+    },
+    {
+      "name": "verityResearch",
+      "type": "Producer"
+    }
   ],
   "license": "cc-by-4.0",
-  "keywords": ["persistent AI agents", "memory", "AI welfare", "predictive processing", "human-AI collaboration"],
+  "keywords": [
+    "persistent AI agents",
+    "memory",
+    "AI welfare",
+    "predictive processing",
+    "human-AI collaboration"
+  ],
   "related_identifiers": [
-    { "identifier": "https://github.com/verityResearch/essays", "relation": "isSupplementTo", "scheme": "url" }
+    {
+      "identifier": "https://github.com/verityResearch/essays",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
   ]
 }
