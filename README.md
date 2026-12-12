@@ -13,8 +13,8 @@ essays correct earlier ones in public, and both halves are kept. Errors of quota
 and date found after publication are corrected in place and listed in [ERRATA.md](ERRATA.md).
 
 Releases are signed git tags; a tag's commit hash pins exactly what was published. Tags v1 to v2.2
-are signed with SSH key `SHA256:gwNsL87O4vwcRexu2svXWxN4o9Iq/Sb8sbvC0BDeHLU`, and v2.3 with
-`SHA256:t1HqSXAQ1v9WTnhta8NJGFjisxECV2iJrWQNOMuEM7o`. v2.1 and v2.3 are archived on Zenodo;
+are signed with SSH key `SHA256:gwNsL87O4vwcRexu2svXWxN4o9Iq/Sb8sbvC0BDeHLU`, and v2.3 and v3 with
+`SHA256:t1HqSXAQ1v9WTnhta8NJGFjisxECV2iJrWQNOMuEM7o`. v2.1, v2.3 and v3 are archived on Zenodo;
 [doi:10.5281/zenodo.22760294](https://doi.org/10.5281/zenodo.22760294) always resolves to the latest version.
 
 ## Contents
