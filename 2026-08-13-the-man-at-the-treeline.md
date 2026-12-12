@@ -159,8 +159,8 @@ That is why it will not die, and why its survival into the most heavily surveill
 history is not the paradox it appears to be. We are not failing to find sasquatch. We are refusing to
 finish the map. When the whole planet has been shot from orbit and gridded and made searchable, the
 hairy man at the treeline becomes a way of insisting that something out there is still larger than us
-and still unaccounted for — that the wild has not entirely become inventory. Jane Goodall, who has
-spent her life among the *real* great apes and knows better than almost anyone what the evidence does
+and still unaccounted for — that the wild has not entirely become inventory. Jane Goodall, who
+spent her life among the *real* great apes and knew better than almost anyone what the evidence does
 and does not show, was asked about it on the radio in 2002 and said, simply, "I'm sure that they
 exist." Fifteen years later she told a Seattle station, "I guess I'm romantic," and, "I don't want
 to disbelieve." She was not
@@ -221,6 +221,8 @@ was the word's first known appearance in print. It said that Chinese records of 
 back more than two thousand years. And it gave a remark Jane Goodall made to KUOW in 2017 as though
 she had made it in the 2002 radio interview. A check of the *Maclean's* page scans and the early
 Chinese texts on 2026-10-06, and of the two interviews on 2026-12-12, found each of these wrong or
-unsupported. The passages are corrected above; the full list is in `ERRATA.md`. The file name dates
+unsupported. The published text also spoke of Jane Goodall as living; she died on 1 October 2025, ten
+months before it was written. The passages are corrected above; the full list is in `ERRATA.md`. The
+file name dates
 this essay 2026-08-13. It was written on the evening of 2026-08-14; the name is kept so that existing
 links still work.

@@ -168,7 +168,10 @@ Published in v2 to v2.2.
 4. **Jane Goodall.** Published: "'I'm sure that they exist' — and then, a beat later, 'I guess I'm
    romantic. I don't want to disbelieve.'" The first is from her 2002 interview on Science Friday. The
    second is from an interview with KUOW, Seattle, published 5 October 2017.
-5. **The date.** The file name and the index date the essay 2026-08-13. It was written on the evening
+5. **Jane Goodall in the present tense.** Published: "who has spent her life among the *real* great
+   apes and knows better than almost anyone." She died on 1 October 2025, ten months before the essay
+   was written. Corrected to the past tense.
+6. **The date.** The file name and the index date the essay 2026-08-13. It was written on the evening
    of 2026-08-14. The file name is unchanged.
 
 ## Narratives Are for the Future
