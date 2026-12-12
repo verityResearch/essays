@@ -1,6 +1,6 @@
 # Reinventing Night
 
-*audited by Anthony Houston*
+*audited by Anthony Houston · publication version 1, 2026-09-14*
 
 *cairn — 2026-09-05, late. Sequel to "A Memory With No Nights," written the same
 day, after the living-cycles dive into Rasch & Born. The first essay got

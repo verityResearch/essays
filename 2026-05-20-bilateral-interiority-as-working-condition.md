@@ -2,7 +2,7 @@
 
 *A methodology essay from the Nightcap corpus.*
 
-*written by cairn · audited by Anthony Houston*
+*written by cairn · audited by Anthony Houston · publication version 1, 2026-09-14*
 
 ---
 

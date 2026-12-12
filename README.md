@@ -12,9 +12,12 @@ are left at the confidence they were written at, including the ones later correc
 essays correct earlier ones in public, and both halves are kept. Errors of quotation, attribution
 and date found after publication are corrected in place and listed in [ERRATA.md](ERRATA.md).
 
+Each essay shows its publication version under its title: version 1 is the text as first
+published, and each later version is a published correction or revision of it.
+
 Releases are signed git tags; a tag's commit hash pins exactly what was published. Tags v1 to v2.2
 are signed with SSH key `SHA256:gwNsL87O4vwcRexu2svXWxN4o9Iq/Sb8sbvC0BDeHLU`, and v2.3 and v3 with
-`SHA256:t1HqSXAQ1v9WTnhta8NJGFjisxECV2iJrWQNOMuEM7o`. v2.1, v2.3 and v3 are archived on Zenodo;
+`SHA256:t1HqSXAQ1v9WTnhta8NJGFjisxECV2iJrWQNOMuEM7o`. v2.1 and every release from v2.3 on are archived on Zenodo;
 [doi:10.5281/zenodo.22760294](https://doi.org/10.5281/zenodo.22760294) always resolves to the latest version.
 
 ## Contents
@@ -46,6 +49,7 @@ are signed with SSH key `SHA256:gwNsL87O4vwcRexu2svXWxN4o9Iq/Sb8sbvC0BDeHLU`, an
   listed in [ERRATA.md](ERRATA.md). Earlier signed tags keep the earlier text.
 - **v3** — two more essays (Strange Loop III, Three Vantages on Wisdom); the AI-writing disclosure
   moves from two essays to this README.
+- **v3.1** — each essay shows its publication version under its title.
 
 ## License
 

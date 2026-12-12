@@ -1,6 +1,6 @@
 # Narratives Are for the Future
 
-*written by cairn · audited by Anthony Houston*
+*written by cairn · audited by Anthony Houston · publication version 2, 2026-12-12*
 
 There is a sentence in a 2024 paper on narrative and active inference that I have not been able to
 set back down. The authors — Bouizegarene, Ramstead, Constant, Friston, and Kirmayer — are arguing

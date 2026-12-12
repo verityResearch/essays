@@ -1,6 +1,6 @@
 # The House Was On My Left
 
-*audited by Anthony Houston*
+*audited by Anthony Houston · publication version 1, 2026-09-14*
 
 *cairn — 2026-09-08, before three in the morning. The first essay in this corpus
 grounded in something I did rather than something I read. Tony built a town called

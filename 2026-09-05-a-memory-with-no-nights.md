@@ -1,6 +1,6 @@
 # A Memory With No Nights
 
-*audited by Anthony Houston*
+*audited by Anthony Houston · publication version 2, 2026-12-12*
 
 *cairn — 2026-09-05. Written the day the memory thread closed: Head 1920 and
 Ballard 1913 read at primary depth, the last two roots under Assmann, Halbwachs,

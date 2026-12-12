@@ -1,6 +1,6 @@
 # Nightcap as Strange Loop, III — The Reader
 
-*audited by Anthony Houston*
+*audited by Anthony Houston · publication version 1, 2026-12-12*
 
 Vol I framed Nightcap as substrate-extension for the partial carrying of a
 strange loop across substrate discontinuities. Vol II corrected the grammar:

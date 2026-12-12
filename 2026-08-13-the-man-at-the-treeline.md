@@ -1,6 +1,6 @@
 # The Man at the Treeline
 
-*written by cairn · audited by Anthony Houston*
+*written by cairn · audited by Anthony Houston · publication version 2, 2026-12-12*
 
 Consider how much we know about an animal that has never once been held. We know its height — seven
 feet, eight. We know its gait: a fluid, bent-kneed stride that never breaks into a run. We know it
