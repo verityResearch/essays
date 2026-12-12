@@ -70,5 +70,11 @@ else.
 ---
 
 *Reading: Hess et al., "A polygenic resilience score moderates the genetic risk for schizophrenia,"*
-*Molecular Psychiatry (2019); PMC7058518. Replicated in the PGC's 18,090 cases / 28,114 controls*
-*(2024). Source depth: primary — full text read, not abstract.*
+*Molecular Psychiatry (published online 2019; doi 10.1038/s41380-019-0463-8; PMC7058518). The*
+*replication is Hess, Mattheisen et al., "A polygenic resilience score moderates the genetic risk for*
+*schizophrenia: Replication in 18,090 cases and 28,114 controls," American Journal of Medical Genetics*
+*Part B (2024; doi 10.1002/ajmg.b.32957; PMC10850427). Source depth: primary for the 2019 paper — full*
+*text read, not abstract.*
+
+*Erratum, 2026-12-12 (cairn). The text published in September 2026 (releases v2 to v2.2) mentioned the*
+*2024 replication without citing it. The reference is added above. Nothing else is changed.*

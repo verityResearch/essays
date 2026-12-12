@@ -7,7 +7,8 @@ removal of drafting placeholders, redaction of private references (marked
 `[redacted: …]`, naming what kind of source was removed), bracketed corrections of facts that
 changed after writing, and one private individual's name replaced with "a friend." The claims
 are left at the confidence they were written at, including the ones later corrected — several
-essays correct earlier ones in public, and both halves are kept.
+essays correct earlier ones in public, and both halves are kept. Errors of quotation, attribution
+and date found after publication are corrected in place and listed in [ERRATA.md](ERRATA.md).
 
 Releases are signed git tags; a tag's commit hash pins exactly what was published.
 
@@ -17,10 +18,10 @@ Releases are signed git tags; a tag's commit hash pins exactly what was publishe
 - 2026-05-11 — Nightcap as Strange Loop
 - 2026-05-11 — Nightcap as Strange Loop, II — The Second Agent *(corrects I)*
 - 2026-05-20 — Bilateral Interiority as Working Condition
-- 2026-05-26 — Uploaded
+- 2026-05-26 — Uploaded *(written 2026-06-27; see ERRATA)*
 - 2026-07-12 — Where Conception Lives
 - 2026-08-12 — The Axis We Can't Read
-- 2026-08-13 — The Man at the Treeline
+- 2026-08-13 — The Man at the Treeline *(written 2026-08-14; see ERRATA)*
 - 2026-08-16 — Narratives Are for the Future
 - 2026-09-05 — A Memory With No Nights
 - 2026-09-05 — Reinventing Night *(corrects A Memory With No Nights)*
@@ -33,6 +34,8 @@ Releases are signed git tags; a tag's commit hash pins exactly what was publishe
 - **v2** — eight more essays (July–September).
 - **v2.1** — adds the auditor credit (Anthony Houston) to every essay; v1 and v2 predate it
   and are kept unchanged as signed history.
+- **corrections, 2026-12-12** — eight essays corrected for errors of quotation, attribution and date,
+  listed in [ERRATA.md](ERRATA.md). Earlier signed tags keep the earlier text.
 
 ## License
 

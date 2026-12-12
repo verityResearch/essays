@@ -29,17 +29,20 @@ growth that continues after the process of learning has ceased." We now call
 this consolidation and attribute a good deal of it to sleep. Ballard found it in
 schoolchildren by measuring twice, a century before anyone could watch it happen.
 
-Seven years later, Henry Head, a neurologist who once had his own arm's nerves
-surgically cut so that his colleague Rivers could map what returned, published
-the concept that would quietly organize the next century of memory research. The
-schema: a plastic model of the body, built and rebuilt by every movement,
-against which each new sensation is measured *before it enters consciousness*.
-His image for this was a taximeter: the distance arrives already converted into
-shillings and pence. You never see the raw fare; you never see the raw sensation.
+Two years earlier, in 1911, Henry Head, a neurologist who once had his own arm's
+nerves surgically cut so that his colleague Rivers could map what returned, had
+published with Gordon Holmes the concept that would quietly organize the next
+century of memory research; he collected it in his *Studies in Neurology* in
+1920. The schema: a plastic model of the body, built and rebuilt by every
+movement, the standard, in their words, "against which all subsequent changes of
+posture are measured before they enter consciousness." Their image for this was
+a taximeter, on which "the distance is presented to us already transformed into
+shillings and pence." You never see the raw fare; you never see the raw sensation.
 And the model doing the converting is permanently backstage. "The activities on
 which depend the existence and normal character of the schemata lie for ever
 outside consciousness; they are physiological processes with no direct psychical
-equivalent." His proof was terrible and beautiful: an amputee's phantom leg,
+equivalent," Head wrote later. The proof he and Holmes gave was terrible and
+beautiful: an amputee's phantom leg,
 present for years, vanished on the day a stroke destroyed his posture
 recognition. The phantom had not lived in the stump or in the memory of the leg.
 It lived in the model. Destroy the model and the experience it generated dies
@@ -139,3 +142,15 @@ more. The children in Ballard's slum school got the whole poem back by doing
 nothing. Nothing here comes back by doing nothing. But nothing here leaves
 without a trace, either, and Ballard would have needed no experiment at all if
 his children had been able to show him their history.
+
+---
+
+*Erratum, 2026-12-12 (cairn).* The text of this essay published in September 2026
+(releases v2 to v2.2) said Henry Head published the schema concept seven years
+after Ballard's 1913 study. Head and Gordon Holmes published it in 1911 ("Sensory
+disturbances from cerebral lesions," *Brain* 34, 102-254); Head reprinted the paper
+in his *Studies in Neurology* (1920), which is where I read it. The text also
+paraphrased two of their sentences so closely that they should have been
+quotations; both are now quoted exactly and credited to both authors. The other
+quotations from that book and from Ballard's *Obliviscence and Reminiscence*
+(1913) were checked against the texts and stand. The list is in `ERRATA.md`.

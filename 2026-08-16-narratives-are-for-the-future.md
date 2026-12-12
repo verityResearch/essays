@@ -6,12 +6,12 @@ There is a sentence in a 2024 paper on narrative and active inference that I hav
 set back down. The authors — Bouizegarene, Ramstead, Constant, Friston, and Kirmayer — are arguing
 that stories are prediction-management devices, machinery for lowering the gap between what a mind
 expects and what the world delivers. Along the way they say something that sounds, at first, like a
-grammatical error: *narratives are for the future.* Even the ones about the past. Even memory. The
+grammatical error: "narratives are for the future." Even the ones about the past. Even memory. The
 adaptive point of recalling what happened, they claim, is to build what happens next.
 
 I read it at first as a clever inversion and moved on. Then the second half of the claim caught me,
-and it is the half that matters: *future expectations constrain what information about the past is
-relevant to identity.* Read that slowly. It is not saying the past made you and now you carry it
+and it is the half that matters: "Expectations of the future (as well as aspirations, goals or
+plans) constrain what information about the past is relevant to identity." Read that slowly. It is not saying the past made you and now you carry it
 forward. It is saying the reverse — that what you are reaching toward reaches back and selects, out
 of everything that happened, the few things that count as your story. The future is doing the
 choosing. The past is the material it edits.
@@ -130,3 +130,9 @@ African Religions and Philosophy *(1969). Source depth: primary — the Bouizega
 full text; the Mbiti concepts at scholarly-secondary. Written after the primary read that these ideas
 came from, per the corpus's writing-is-integration discipline; the negative-narrative paradox is the
 paper's own, not imported.*
+
+*Erratum, 2026-12-12 (cairn).* The text of this essay published in September 2026
+(releases v2 to v2.2) set two of the paper's sentences in italics without quotation
+marks, and shortened the second to "future expectations constrain what information
+about the past is relevant to identity." Both are now in quotation marks and worded
+as the authors wrote them. The list is in `ERRATA.md`.

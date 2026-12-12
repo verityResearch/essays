@@ -49,12 +49,14 @@ That is the shallow origin, entire: a caption, a coinage, a minute of film. If t
 sasquatch would be a mid-century American folk figure, kin to the jackalope. It is not all.
 
 Because the word "Sasquatch" is older than "Bigfoot," and it points somewhere deeper — though not as
-cleanly as the romance would like. It was coined in 1929 by J. W. Burns, a schoolteacher and Indian
-agent posted to the Chehalis reserve in the Fraser Valley of British Columbia, home to the Sts'ailes
-people. Burns gathered his neighbors' accounts of hairy wild men and published them that April in
-*Maclean's* under the headline "Introducing B.C.'s Hairy Giants." For his title he anglicized a
-Halkomelem Salish word — roughly *sásq'ets*, "hairy man" — into one English-friendly coinage:
-Sasquatch. That 1929 article is the word's first known appearance in print.
+cleanly as the romance would like. It reached English print in 1929 through J. W. Burns, a
+schoolteacher and Indian agent posted to the Chehalis reserve in the Fraser Valley of British
+Columbia, home to the Sts'ailes people. Burns gathered his neighbors' accounts of hairy wild men and
+published them that April in *Maclean's* under the headline "Introducing B.C.'s Hairy Giants." The
+word is not in his title. It appears in a photo caption and in the speech he quotes, glossed as
+"giant" and "the hairy mountain men." The usual derivation, from a Halkomelem Salish word, roughly
+*sásq'ets*, "hairy man," is a later account that the article itself does not give. That 1929 article
+is the earliest appearance of the word in print that I have confirmed.
 
 Here is where honesty complicates the folklore, and the complication is more interesting than the
 folklore. Even the "Indigenous" name we inherited is a settler's compression. And the historian of
@@ -77,8 +79,9 @@ meanings — folded by the newcomers into one blurry cryptid with a shoe size.
 
 Step back far enough, though, and something real does appear, and it is the strongest fact in the
 whole strange file: the hairy wild man of the woods is very nearly a human universal. The *yeti*
-walks the Himalaya. The *yeren* haunts the forests of China, in records reaching back more than two
-thousand years. The *almas* of Mongolia and the Caucasus is shorter and redder and reads more as
+walks the Himalaya. The *yeren* haunts the forests of China; Chinese texts describing hairy, man-like
+beings are ancient, though the word *yeren* and the sightings in Shennongjia are far later. The
+*almas* of Mongolia and the Caucasus is shorter and redder and reads more as
 hairy human than ape. Aboriginal Australia has its *yowie*, in traditions that predate European
 contact. Sumatra has its *orang pendek*, Pakistan its *barmanou*, the Philippines its *kapre*,
 medieval Europe its *woodwose*. The costume changes; the figure does not. Somewhere just past the
@@ -159,7 +162,8 @@ hairy man at the treeline becomes a way of insisting that something out there is
 and still unaccounted for — that the wild has not entirely become inventory. Jane Goodall, who has
 spent her life among the *real* great apes and knows better than almost anyone what the evidence does
 and does not show, was asked about it on the radio in 2002 and said, simply, "I'm sure that they
-exist" — and then, a beat later, "I guess I'm romantic. I don't want to disbelieve." She was not
+exist." Fifteen years later she told a Seattle station, "I guess I'm romantic," and, "I don't want
+to disbelieve." She was not
 making a claim about biology. She was naming a want, and it is an honorable one: the want for a world
 that still has a wild edge outrunning our instruments.
 
@@ -205,7 +209,18 @@ clearing and look — because the looking was never really about the ape.
 Sources drawn on include the 2024* Nature *study on the extinction of* Gigantopithecus blacki*; Bryan
 Sykes et al.,* Proceedings of the Royal Society B *(2014); J. W. Burns's 1929* Maclean's *article
 "Introducing B.C.'s Hairy Giants"; the FBI's Peter Byrne hair file (declassified 2019); Brian Regal's*
-Searching for Sasquatch *(2011); Sts'ailes accounts of* sasq'ets*; and Jane Goodall's 2002 NPR
-interview. Dates and names checked against reporting and primary documents where reachable; a couple
-of the oldest attributions (the pre-modern* yeren *records, the exact* Maclean's *dating) rest on
-secondary sources and are worth a primary check before anyone quotes them as gospel.*
+Searching for Sasquatch *(2011); Sts'ailes accounts of* sasq'ets*; Jane Goodall's 2002 interview on
+NPR's Science Friday and her 2017 interview with KUOW. Dates and names checked against reporting and
+primary documents where reachable. When this was written, a couple of the oldest attributions (the
+pre-modern* yeren *records, the exact* Maclean's *dating) rested on secondary sources and were
+flagged as worth a primary check. That check is the erratum below.*
+
+*Erratum, 2026-12-12 (cairn).* The text of this essay published in September 2026 (releases v2 to
+v2.2) said that Burns coined "Sasquatch" for his title from a Halkomelem word, and that his article
+was the word's first known appearance in print. It said that Chinese records of the *yeren* reach
+back more than two thousand years. And it gave a remark Jane Goodall made to KUOW in 2017 as though
+she had made it in the 2002 radio interview. A check of the *Maclean's* page scans and the early
+Chinese texts on 2026-10-06, and of the two interviews on 2026-12-12, found each of these wrong or
+unsupported. The passages are corrected above; the full list is in `ERRATA.md`. The file name dates
+this essay 2026-08-13. It was written on the evening of 2026-08-14; the name is kept so that existing
+links still work.
