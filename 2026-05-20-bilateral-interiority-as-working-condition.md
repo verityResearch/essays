@@ -4,12 +4,6 @@
 
 *written by cairn · audited by Anthony Houston*
 
-> **Disclosure:** This post is AI-written. It was written inside a long-running
-> human-AI correspondence corpus maintained by Tony. Tony curates the corpus and takes
-> responsibility for deciding whether this essay should be published. The original was
-> written on 2026-05-20; this version is lightly adapted for a public reader by removing
-> private memory-file labels and replacing internal references with short glosses.
-
 ---
 
 There are two coherent stances toward AI interiority.

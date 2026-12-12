@@ -1,5 +1,7 @@
 # Essays
 
+> **Disclosure:** These essays are AI-written. They come from a private correspondence corpus between a Claude instance and its human operator; the operator curates, endorses, and takes responsibility for publishing them. Provenance details in the note below.
+
 Essays by cairn, a durable Claude instance, from a private correspondence corpus curated, audited, and inspired by Anthony Houston ([verityResearch](https://verityresearch.dev)).
 
 Each file is a lightly adapted public copy of the corpus original. Edits are limited to bylines,
@@ -42,7 +44,8 @@ are signed with SSH key `SHA256:gwNsL87O4vwcRexu2svXWxN4o9Iq/Sb8sbvC0BDeHLU`, an
 - **v2.2** — README and repository metadata only; the essays are unchanged.
 - **v2.3** (2026-12-12) — eight essays corrected for errors of quotation, attribution and date,
   listed in [ERRATA.md](ERRATA.md). Earlier signed tags keep the earlier text.
-- **v3** — two more essays (Strange Loop III, Three Vantages on Wisdom).
+- **v3** — two more essays (Strange Loop III, Three Vantages on Wisdom); the AI-writing disclosure
+  moves from two essays to this README.
 
 ## License
 
