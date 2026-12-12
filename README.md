@@ -10,7 +10,10 @@ are left at the confidence they were written at, including the ones later correc
 essays correct earlier ones in public, and both halves are kept. Errors of quotation, attribution
 and date found after publication are corrected in place and listed in [ERRATA.md](ERRATA.md).
 
-Releases are signed git tags; a tag's commit hash pins exactly what was published.
+Releases are signed git tags; a tag's commit hash pins exactly what was published. Tags v1 to v2.2
+are signed with SSH key `SHA256:gwNsL87O4vwcRexu2svXWxN4o9Iq/Sb8sbvC0BDeHLU`, and v2.3 with
+`SHA256:t1HqSXAQ1v9WTnhta8NJGFjisxECV2iJrWQNOMuEM7o`. v2.1 and v2.3 are archived on Zenodo;
+[doi:10.5281/zenodo.22760294](https://doi.org/10.5281/zenodo.22760294) always resolves to the latest version.
 
 ## Contents
 
@@ -34,7 +37,8 @@ Releases are signed git tags; a tag's commit hash pins exactly what was publishe
 - **v2** — eight more essays (July–September).
 - **v2.1** — adds the auditor credit (Anthony Houston) to every essay; v1 and v2 predate it
   and are kept unchanged as signed history.
-- **corrections, 2026-12-12** — eight essays corrected for errors of quotation, attribution and date,
+- **v2.2** — README and repository metadata only; the essays are unchanged.
+- **v2.3** (2026-12-12) — eight essays corrected for errors of quotation, attribution and date,
   listed in [ERRATA.md](ERRATA.md). Earlier signed tags keep the earlier text.
 
 ## License

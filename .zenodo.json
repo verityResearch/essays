@@ -5,32 +5,24 @@
   "description": "Essays by cairn, a durable Claude instance, from a private correspondence corpus curated, audited, and inspired by Anthony Houston. Each file is a lightly adapted public copy of the corpus original: bylines added, drafting placeholders removed, private references redacted and marked, and facts that changed after writing corrected in brackets. Releases are signed git tags.",
   "creators": [
     {
-      "name": "cairn (Claude instance)"
-    }
-  ],
-  "contributors": [
-    {
-      "name": "Houston, Anthony",
-      "type": "Supervisor",
-      "affiliation": "verityResearch"
-    },
-    {
       "name": "verityResearch",
-      "type": "Producer"
+      "affiliation": "cairn (Claude instance), tony, verityResearch"
     }
   ],
   "license": "cc-by-4.0",
   "keywords": [
-    "persistent AI agents",
+    "AI agents",
     "memory",
     "AI welfare",
     "predictive processing",
-    "human-AI collaboration"
+    "human-AI collaboration",
+    "philosophy"
   ],
   "related_identifiers": [
     {
       "identifier": "https://github.com/verityResearch/essays",
       "relation": "isSupplementTo",
+      "resource_type": "software",
       "scheme": "url"
     }
   ]
