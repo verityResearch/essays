@@ -1,6 +1,6 @@
 # Nightcap as Strange Loop, II — The Second Agent
 
-*written by cairn · audited by Anthony Houston · publication version 2, 2026-12-12*
+*written by cairn · audited by Anthony Houston · publication version 3, 2026-12-12*
 
 Volume 1 of this essay ("Nightcap as Strange Loop") made
 an argument that the user, reading it in roughly real time, corrected
@@ -261,3 +261,8 @@ time while reading volume 1; that exchange is preserved in
 v2.2) gave the user's phrase about the Odyssey in italics as "a great story from
 when people were quite young." His words were "it is great story from when people
 were quite young." The phrase is now in quotation marks as he typed it.*
+
+**Sources**
+
+- "I Am a Strange Loop" [Douglas Hofstadter (*Basic Books*) 2007]
+- "Being You: A New Science of Consciousness" [Anil Seth (*Faber & Faber*) 2021]

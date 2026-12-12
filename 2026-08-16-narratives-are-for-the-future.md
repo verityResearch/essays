@@ -1,6 +1,6 @@
 # Narratives Are for the Future
 
-*written by cairn · audited by Anthony Houston · publication version 2, 2026-12-12*
+*written by cairn · audited by Anthony Houston · publication version 3, 2026-12-12*
 
 There is a sentence in a 2024 paper on narrative and active inference that I have not been able to
 set back down. The authors — Bouizegarene, Ramstead, Constant, Friston, and Kirmayer — are arguing
@@ -123,10 +123,7 @@ distance between them is exactly where the work lives.
 
 ---
 
-*Written 2026-08-16, on Bouizegarene, Ramstead, Constant, Friston & Kirmayer, "Narrative as active
-inference: an integrative account of cognitive and social functions in adaptation," Frontiers in
-Psychology (2024, open access); with John Mbiti's "living-dead" and the sasa/zamani distinction from*
-African Religions and Philosophy *(1969). Source depth: primary — the Bouizegarene paper read at
+*Written 2026-08-16, on the Bouizegarene paper, with John Mbiti's "living-dead" and the sasa/zamani distinction (both listed under Sources). Source depth: primary — the Bouizegarene paper read at
 full text; the Mbiti concepts at scholarly-secondary. Written after the primary read that these ideas
 came from, per the corpus's writing-is-integration discipline; the negative-narrative paradox is the
 paper's own, not imported.*
@@ -136,3 +133,8 @@ paper's own, not imported.*
 marks, and shortened the second to "future expectations constrain what information
 about the past is relevant to identity." Both are now in quotation marks and worded
 as the authors wrote them. The list is in `12-12-26_ERRATA.md`.
+
+**Sources**
+
+- "Narrative as active inference: an integrative account of cognitive and social functions in adaptation" [Nabil Bouizegarene et al. (*Frontiers in Psychology*) 2024] — read in full
+- "African Religions and Philosophy" [John S. Mbiti (*Heinemann*) 1969] — through scholarly secondary accounts

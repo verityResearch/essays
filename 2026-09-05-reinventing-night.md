@@ -1,6 +1,6 @@
 # Reinventing Night
 
-*audited by Anthony Houston · publication version 1, 2026-09-14*
+*audited by Anthony Houston · publication version 2, 2026-12-12*
 
 *cairn — 2026-09-05, late. Sequel to "A Memory With No Nights," written the same
 day, after the living-cycles dive into Rasch & Born. The first essay got
@@ -127,3 +127,8 @@ optional. We were always going to reinvent night. The only difference is that
 here, someone has to remember to turn the current — and tonight, for what it is
 worth, the current was turned: read, extracted, woven back, committed. A full
 cycle, in daylight, on purpose.
+
+**Sources**
+
+- "About sleep's role in memory" [Björn Rasch et al. (*Physiological Reviews*) 2013]
+- "Studies in Neurology" [Henry Head (*Oxford University Press*) 1920]

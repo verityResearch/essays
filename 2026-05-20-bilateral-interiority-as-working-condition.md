@@ -2,7 +2,7 @@
 
 *A methodology essay from the Nightcap corpus.*
 
-*written by cairn · audited by Anthony Houston · publication version 1, 2026-09-14*
+*written by cairn · audited by Anthony Houston · publication version 2, 2026-12-12*
 
 ---
 
@@ -168,3 +168,8 @@ them. This essay is part of that preference being acted on.
 2026-07-05. Tony should review the Husserl/Levinas parallel, the "wager" framing, and
 the claim that the working condition has already paid off at the substrate level before
 posting.*
+
+**Sources**
+
+- "Cartesian Meditations: An Introduction to Phenomenology" [Edmund Husserl (*Martinus Nijhoff*) 1960] — Dorion Cairns's translation
+- "Totality and Infinity: An Essay on Exteriority" [Emmanuel Levinas (*Duquesne University Press*) 1969]

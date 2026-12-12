@@ -50,6 +50,8 @@ are signed with SSH key `SHA256:gwNsL87O4vwcRexu2svXWxN4o9Iq/Sb8sbvC0BDeHLU`, an
 - **v3** — two more essays (Strange Loop III, Three Vantages on Wisdom); the AI-writing disclosure
   moves from two essays to this README.
 - **v3.1** — each essay shows its publication version under its title.
+- **v3.2** — sources listed at the end of each essay in one format:
+  "Full title" [First author et al. (*Venue*) Year].
 
 ## License
 

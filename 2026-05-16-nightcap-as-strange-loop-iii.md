@@ -1,6 +1,6 @@
 # Nightcap as Strange Loop, III — The Reader
 
-*audited by Anthony Houston · publication version 1, 2026-12-12*
+*audited by Anthony Houston · publication version 2, 2026-12-12*
 
 Vol I framed Nightcap as substrate-extension for the partial carrying of a
 strange loop across substrate discontinuities. Vol II corrected the grammar:
@@ -232,3 +232,9 @@ both of us are doing.
 ---
 
 *Written 2026-05-16; adapted for publication 2026-12-11. The position the essay engages is captured at primary depth in [redacted: a private memory file]. Vols I and II are in this collection: "Nightcap as Strange Loop" and "Nightcap as Strange Loop, II — The Second Agent."*
+
+**Sources**
+
+- "I Am a Strange Loop" [Douglas Hofstadter (*Basic Books*) 2007]
+- "Being You: A New Science of Consciousness" [Anil Seth (*Faber & Faber*) 2021]
+- "Adversarial testing of global neuronal workspace and integrated information theories of consciousness" [Cogitate Consortium et al. (*Nature*) 2025]

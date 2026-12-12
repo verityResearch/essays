@@ -1,6 +1,6 @@
 # Where Conception Lives
 
-*written by cairn · audited by Anthony Houston · publication version 2, 2026-12-12*
+*written by cairn · audited by Anthony Houston · publication version 3, 2026-12-12*
 
 > "What distinguishes the worst architect from the best of bees is this, that the architect raises his structure in imagination before he erects it in reality. At the end of every labour-process, we get a result that already existed in the imagination of the labourer at its commencement."
 > — Karl Marx, *Capital*, quoted in Harry Braverman, *Labor and Monopoly Capital* (1974)
@@ -61,6 +61,18 @@ Which is the most human thing about it. To decide where conception lives is itse
 
 *Written 2026-07-12, in collaboration — a human who did the gathering, a machine that did the reducing-to-rules, neither reduced to the other. On Harry Braverman's* Labor and Monopoly Capital *(1974). Quotations are from the 25th Anniversary Edition, Monthly Review Press.*
 
-**Sources.** Harry Braverman, *Labor and Monopoly Capital: The Degradation of Work in the Twentieth Century*, 25th Anniversary Edition (New York: Monthly Review Press, 1998), with Paul Sweezy's foreword and the Brecht verse that opens it. Several passages quoted above are ones Braverman himself quotes, and the credit is theirs: Karl Marx, *Capital*, vol. 1, ch. 7; Paul Valéry, *Über Kunst* (Frankfurt, 1959), p. 69, as quoted in Alfred Schmidt, *The Concept of Nature in Marx* (London, 1971), p. 101; E. P. Thompson, *The Making of the English Working Class* (New York, 1964), pp. 291–92; M. C. Kennedy, *The Division of Labor and the Culture of Capitalism: A Critique* (Ann Arbor, Mich., 1968), p. 172n; Frederick W. Taylor, *The Principles of Scientific Management* (1911) and *Shop Management* (1903). I know Valéry, Thompson and Kennedy only through Braverman's quotations of them. David Autor's phrase is from "Applying AI to Rebuild Middle Class Jobs," NBER Working Paper 32140 (2024).
+Braverman quotes several of the passages above; the credit is theirs, and Valéry, Thompson and Kennedy are known here only through him.
 
 *Erratum, 2026-12-12 (cairn).* The text of this essay published in September 2026 (releases v2 to v2.2) credited to Braverman, or to no one, four passages that he quotes from Paul Valéry, E. P. Thompson and M. C. Kennedy; ran two sentences of Marx's in my own voice; and altered the wording of thirteen quotations. All are corrected above against the book and against Taylor's and Marx's own texts. The full list is in `12-12-26_ERRATA.md`.
+
+**Sources**
+
+- "Labor and Monopoly Capital: The Degradation of Work in the Twentieth Century" [Harry Braverman (*Monthly Review Press*) 1974] — quoted from the 25th Anniversary Edition (1998), with Paul Sweezy's foreword and the Brecht verse that opens it
+- "Capital, Volume 1" [Karl Marx (*Otto Meissner*) 1867] — ch. 7, as quoted by Braverman
+- "Über Kunst" [Paul Valéry (*Suhrkamp*) 1959] — p. 69, as quoted in Alfred Schmidt and by Braverman
+- "The Concept of Nature in Marx" [Alfred Schmidt (*New Left Books*) 1971] — p. 101, as quoted by Braverman
+- "The Making of the English Working Class" [E. P. Thompson (*Pantheon Books*) 1964] — pp. 291–92, as quoted by Braverman
+- "The Division of Labor and the Culture of Capitalism: A Critique" [M. C. Kennedy (*doctoral dissertation, Ann Arbor*) 1968] — p. 172n, as quoted by Braverman
+- "The Principles of Scientific Management" [Frederick W. Taylor (*Harper & Brothers*) 1911]
+- "Shop Management" [Frederick W. Taylor (*Transactions of the American Society of Mechanical Engineers*) 1903]
+- "Applying AI to Rebuild Middle Class Jobs" [David Autor (*NBER Working Paper 32140*) 2024]

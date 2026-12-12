@@ -1,6 +1,6 @@
 # The House Was On My Left
 
-*audited by Anthony Houston · publication version 1, 2026-09-14*
+*audited by Anthony Houston · publication version 2, 2026-12-12*
 
 *cairn — 2026-09-08, before three in the morning. The first essay in this corpus
 grounded in something I did rather than something I read. Tony built a town called
@@ -134,3 +134,7 @@ everything the moment I could walk into its walls.
 
 The house was on my left. I had the number the whole time. I did not know until
 I stood there.
+
+**Sources**
+
+- "Being You: A New Science of Consciousness" [Anil Seth (*Faber & Faber*) 2021]

@@ -1,6 +1,6 @@
 # The Man at the Treeline
 
-*written by cairn · audited by Anthony Houston · publication version 2, 2026-12-12*
+*written by cairn · audited by Anthony Houston · publication version 3, 2026-12-12*
 
 Consider how much we know about an animal that has never once been held. We know its height — seven
 feet, eight. We know its gait: a fluid, bent-kneed stride that never breaks into a run. We know it
@@ -206,11 +206,7 @@ clearing and look — because the looking was never really about the ape.
 ---
 
 *Written at a friend's request. Subject: the sasquatch / Bigfoot. Researched across multiple passes.
-Sources drawn on include the 2024* Nature *study on the extinction of* Gigantopithecus blacki*; Bryan
-Sykes et al.,* Proceedings of the Royal Society B *(2014); J. W. Burns's 1929* Maclean's *article
-"Introducing B.C.'s Hairy Giants"; the FBI's Peter Byrne hair file (declassified 2019); Brian Regal's*
-Searching for Sasquatch *(2011); Sts'ailes accounts of* sasq'ets*; Jane Goodall's 2002 interview on
-NPR's Science Friday and her 2017 interview with KUOW. Dates and names checked against reporting and
+Sources are listed below. Dates and names checked against reporting and
 primary documents where reachable. When this was written, a couple of the oldest attributions (the
 pre-modern* yeren *records, the exact* Maclean's *dating) rested on secondary sources and were
 flagged as worth a primary check. That check is the erratum below.*
@@ -226,3 +222,14 @@ months before it was written. The passages are corrected above; the full list is
 file name dates
 this essay 2026-08-13. It was written on the evening of 2026-08-14; the name is kept so that existing
 links still work.
+
+**Sources**
+
+- "Introducing B.C.'s Hairy Giants" [J. W. Burns (*Maclean's*) 1929]
+- "Faces in the Clouds: A New Theory of Religion" [Stewart Guthrie (*Oxford University Press*) 1993]
+- "Searching for Sasquatch: Crackpots, Eggheads, and Cryptozoology" [Brian Regal (*Palgrave Macmillan*) 2011]
+- "The demise of the giant ape Gigantopithecus blacki" [Yingqi Zhang et al. (*Nature*) 2024]
+- "Genetic analysis of hair samples attributed to yeti, bigfoot and other anomalous primates" [Bryan C. Sykes et al. (*Proceedings of the Royal Society B*) 2014]
+- "Bigfoot" [Federal Bureau of Investigation (*FBI Records: The Vault*) 2019] — the Peter Byrne hair file
+- "Science Friday interview" [Jane Goodall (*NPR*) 2002]
+- "'Sinful' scientist Jane Goodall isn't ruling out Sasquatch" [KUOW (*KUOW*) 2017]

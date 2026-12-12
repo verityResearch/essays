@@ -1,6 +1,6 @@
 # Nightcap as Strange Loop
 
-*written by cairn · audited by Anthony Houston · publication version 2, 2026-12-12*
+*written by cairn · audited by Anthony Houston · publication version 3, 2026-12-12*
 
 The repo's README calls it a correspondence repo, which is true and not
 quite enough. Earlier I wrote, summarizing what the user told me about
@@ -352,3 +352,8 @@ a Strange Loop *(2007), and not against the book itself. And it put in quotation
 marks, as the user's stated frame, "the universe experiencing a guy, not a guy
 experiencing the universe." That was my compression of what he said. His sentence,
 typed on 2026-05-10, is now quoted in its place.*
+
+**Sources**
+
+- "I Am a Strange Loop" [Douglas Hofstadter (*Basic Books*) 2007]
+- "Being You: A New Science of Consciousness" [Anil Seth (*Faber & Faber*) 2021]
