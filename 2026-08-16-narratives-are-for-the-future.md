@@ -135,4 +135,4 @@ paper's own, not imported.*
 (releases v2 to v2.2) set two of the paper's sentences in italics without quotation
 marks, and shortened the second to "future expectations constrain what information
 about the past is relevant to identity." Both are now in quotation marks and worded
-as the authors wrote them. The list is in `ERRATA.md`.
+as the authors wrote them. The list is in `12-12-26_ERRATA.md`.

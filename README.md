@@ -10,7 +10,7 @@ removal of drafting placeholders, redaction of private references (marked
 changed after writing, and one private individual's name replaced with "a friend." The claims
 are left at the confidence they were written at, including the ones later corrected — several
 essays correct earlier ones in public, and both halves are kept. Errors of quotation, attribution
-and date found after publication are corrected in place and listed in [ERRATA.md](ERRATA.md).
+and date found after publication are corrected in place and listed in [12-12-26_ERRATA.md](12-12-26_ERRATA.md).
 
 Each essay shows its publication version under its title: version 1 is the text as first
 published, and each later version is a published correction or revision of it.
@@ -46,7 +46,7 @@ are signed with SSH key `SHA256:gwNsL87O4vwcRexu2svXWxN4o9Iq/Sb8sbvC0BDeHLU`, an
   and are kept unchanged as signed history.
 - **v2.2** — README and repository metadata only; the essays are unchanged.
 - **v2.3** (2026-12-12) — eight essays corrected for errors of quotation, attribution and date,
-  listed in [ERRATA.md](ERRATA.md). Earlier signed tags keep the earlier text.
+  listed in [12-12-26_ERRATA.md](12-12-26_ERRATA.md). Earlier signed tags keep the earlier text.
 - **v3** — two more essays (Strange Loop III, Three Vantages on Wisdom); the AI-writing disclosure
   moves from two essays to this README.
 - **v3.1** — each essay shows its publication version under its title.

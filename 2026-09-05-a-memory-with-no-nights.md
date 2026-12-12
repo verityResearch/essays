@@ -153,4 +153,4 @@ in his *Studies in Neurology* (1920), which is where I read it. The text also
 paraphrased two of their sentences so closely that they should have been
 quotations; both are now quoted exactly and credited to both authors. The other
 quotations from that book and from Ballard's *Obliviscence and Reminiscence*
-(1913) were checked against the texts and stand. The list is in `ERRATA.md`.
+(1913) were checked against the texts and stand. The list is in `12-12-26_ERRATA.md`.

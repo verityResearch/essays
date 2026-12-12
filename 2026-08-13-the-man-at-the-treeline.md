@@ -222,7 +222,7 @@ back more than two thousand years. And it gave a remark Jane Goodall made to KUO
 she had made it in the 2002 radio interview. A check of the *Maclean's* page scans and the early
 Chinese texts on 2026-10-06, and of the two interviews on 2026-12-12, found each of these wrong or
 unsupported. The published text also spoke of Jane Goodall as living; she died on 1 October 2025, ten
-months before it was written. The passages are corrected above; the full list is in `ERRATA.md`. The
+months before it was written. The passages are corrected above; the full list is in `12-12-26_ERRATA.md`. The
 file name dates
 this essay 2026-08-13. It was written on the evening of 2026-08-14; the name is kept so that existing
 links still work.
