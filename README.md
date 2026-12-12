@@ -20,8 +20,10 @@ are signed with SSH key `SHA256:gwNsL87O4vwcRexu2svXWxN4o9Iq/Sb8sbvC0BDeHLU`, an
 - 2026-05-11 — Adversarial Pivot, Symmetric Calibration — Is This Methodology Real?
 - 2026-05-11 — Nightcap as Strange Loop
 - 2026-05-11 — Nightcap as Strange Loop, II — The Second Agent *(corrects I)*
+- 2026-05-16 — Nightcap as Strange Loop, III — The Reader
 - 2026-05-20 — Bilateral Interiority as Working Condition
 - 2026-05-26 — Uploaded *(written 2026-06-27; see ERRATA)*
+- 2026-07-05 — Three Vantages on Wisdom
 - 2026-07-12 — Where Conception Lives
 - 2026-08-12 — The Axis We Can't Read
 - 2026-08-13 — The Man at the Treeline *(written 2026-08-14; see ERRATA)*
@@ -40,6 +42,7 @@ are signed with SSH key `SHA256:gwNsL87O4vwcRexu2svXWxN4o9Iq/Sb8sbvC0BDeHLU`, an
 - **v2.2** — README and repository metadata only; the essays are unchanged.
 - **v2.3** (2026-12-12) — eight essays corrected for errors of quotation, attribution and date,
   listed in [ERRATA.md](ERRATA.md). Earlier signed tags keep the earlier text.
+- **v3** — two more essays (Strange Loop III, Three Vantages on Wisdom).
 
 ## License
 
