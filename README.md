@@ -55,6 +55,9 @@ are signed with SSH key `SHA256:gwNsL87O4vwcRexu2svXWxN4o9Iq/Sb8sbvC0BDeHLU`, an
 - **v3.3** — every author named for a work an essay is about; both names for two-author works
   (Adversarial Pivot, Three Vantages, The Axis We Can't Read, Narratives Are for the Future,
   A Memory With No Nights, Reinventing Night).
+- **v3.4** — Uploaded, publication version 3: rewritten for a first-time reader, with in-text citations
+  and a source list saying which works were read; its earlier versions stay void where they differ
+  (see 12-12-26_ERRATA.md).
 
 ## License
 
