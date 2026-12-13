@@ -52,6 +52,9 @@ are signed with SSH key `SHA256:gwNsL87O4vwcRexu2svXWxN4o9Iq/Sb8sbvC0BDeHLU`, an
 - **v3.1** — each essay shows its publication version under its title.
 - **v3.2** — sources listed at the end of each essay in one format:
   "Full title" [First author et al. (*Venue*) Year].
+- **v3.3** — every author named for a work an essay is about; both names for two-author works
+  (Adversarial Pivot, Three Vantages, The Axis We Can't Read, Narratives Are for the Future,
+  A Memory With No Nights, Reinventing Night).
 
 ## License
 

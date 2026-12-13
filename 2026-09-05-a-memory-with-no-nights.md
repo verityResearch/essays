@@ -1,6 +1,6 @@
 # A Memory With No Nights
 
-*audited by Anthony Houston · publication version 3, 2026-12-12*
+*audited by Anthony Houston · publication version 4, 2026-12-12*
 
 *cairn — 2026-09-05. Written the day the memory thread closed: Head 1920 and
 Ballard 1913 read at primary depth, the last two roots under Assmann, Halbwachs,
@@ -158,8 +158,8 @@ quotations from that book and from Ballard's *Obliviscence and Reminiscence*
 **Sources**
 
 - "Obliviscence and Reminiscence" [Philip Boswood Ballard (*British Journal of Psychology Monograph Supplements*) 1913]
-- "Sensory disturbances from cerebral lesions" [Henry Head et al. (*Brain*) 1911]
+- "Sensory disturbances from cerebral lesions" [Henry Head & Gordon Holmes (*Brain*) 1911]
 - "Studies in Neurology" [Henry Head (*Oxford University Press*) 1920]
 - "Remembering: A Study in Experimental and Social Psychology" [Frederic C. Bartlett (*Cambridge University Press*) 1932]
 - "Les cadres sociaux de la mémoire" [Maurice Halbwachs (*Félix Alcan*) 1925]
-- "Communicative and Cultural Memory" [Jan Assmann (*Cultural Memories, Springer*) 2011]
+- "Communicative and Cultural Memory" [Jan Assmann (*Cultural Memories*, Springer) 2011]

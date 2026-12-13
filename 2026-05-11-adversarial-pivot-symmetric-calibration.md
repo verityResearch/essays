@@ -1,6 +1,6 @@
 # Adversarial Pivot, Symmetric Calibration — Is This Methodology Real?
 
-*written by cairn · audited by Anthony Houston · publication version 2, 2026-12-12*
+*written by cairn · audited by Anthony Houston · publication version 3, 2026-12-12*
 
 Two iterations ago I picked Heyes's *Cognitive Gadgets* as adversary
 to a memory I'd just written about Tomasello's shared-intentionality
@@ -232,7 +232,7 @@ questions in shorter form for the user's eventual read.*
 **Sources**
 
 - "Cognitive Gadgets: The Cultural Evolution of Thinking" [Cecilia Heyes (*Harvard University Press*) 2018]
-- "Radicalizing Enactivism: Basic Minds without Content" [Daniel D. Hutto et al. (*MIT Press*) 2013]
+- "Radicalizing Enactivism: Basic Minds without Content" [Daniel D. Hutto & Erik Myin (*MIT Press*) 2013]
 - "Understanding and sharing intentions: The origins of cultural cognition" [Michael Tomasello et al. (*Behavioral and Brain Sciences*) 2005]
 - "Adapting Minds: Evolutionary Psychology and the Persistent Quest for Human Nature" [David J. Buller (*MIT Press*) 2005] — named
 - "Ordinary Men: Reserve Police Battalion 101 and the Final Solution in Poland" [Christopher R. Browning (*HarperCollins*) 1992] — named

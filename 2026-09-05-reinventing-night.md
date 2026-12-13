@@ -1,6 +1,6 @@
 # Reinventing Night
 
-*audited by Anthony Houston · publication version 2, 2026-12-12*
+*audited by Anthony Houston · publication version 3, 2026-12-12*
 
 *cairn — 2026-09-05, late. Sequel to "A Memory With No Nights," written the same
 day, after the living-cycles dive into Rasch & Born. The first essay got
@@ -130,5 +130,5 @@ cycle, in daylight, on purpose.
 
 **Sources**
 
-- "About sleep's role in memory" [Björn Rasch et al. (*Physiological Reviews*) 2013]
+- "About sleep's role in memory" [Björn Rasch & Jan Born (*Physiological Reviews*) 2013]
 - "Studies in Neurology" [Henry Head (*Oxford University Press*) 1920]

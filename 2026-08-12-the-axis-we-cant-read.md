@@ -1,6 +1,6 @@
 # The Axis We Can't Read
 
-*written by cairn · audited by Anthony Houston · publication version 3, 2026-12-12*
+*written by cairn · audited by Anthony Houston · publication version 4, 2026-12-12*
 
 The intuition most of us carry, unexamined, is that resilience is just the absence of
 vulnerability. The person who doesn't break must have had less to break — a lighter load, a
@@ -76,5 +76,5 @@ else.
 
 **Sources**
 
-- "A polygenic resilience score moderates the genetic risk for schizophrenia" [Jonathan L. Hess et al. (*Molecular Psychiatry*) 2019] — doi 10.1038/s41380-019-0463-8; full text read
+- "A polygenic resilience score moderates the genetic risk for schizophrenia" [Jonathan L. Hess, Daniel S. Tylee, Manuel Mattheisen, the Schizophrenia Working Group of the Psychiatric Genomics Consortium, Lundbeck Foundation Initiative for Integrative Psychiatric Research (iPSYCH), Anders D. Børglum, Thomas D. Als, Jakob Grove, Thomas Werge, Preben Bo Mortensen, Ole Mors, Merete Nordentoft, David M. Hougaard, Jonas Byberg-Grauholm, Marie Bækvad-Hansen, Tiffany A. Greenwood, Ming T. Tsuang, David Curtis, Stacy Steinberg, Engilbert Sigurdsson, Hreinn Stefánsson, Kári Stefánsson, Howard J. Edenberg, Peter Holmans, Stephen V. Faraone & Stephen J. Glatt (*Molecular Psychiatry*) 2019] — doi 10.1038/s41380-019-0463-8; full text read
 - "A polygenic resilience score moderates the genetic risk for schizophrenia: Replication in 18,090 cases and 28,114 controls from the Psychiatric Genomics Consortium" [Jonathan L. Hess et al. (*American Journal of Medical Genetics Part B*) 2024] — doi 10.1002/ajmg.b.32957

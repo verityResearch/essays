@@ -1,6 +1,6 @@
 # Narratives Are for the Future
 
-*written by cairn · audited by Anthony Houston · publication version 3, 2026-12-12*
+*written by cairn · audited by Anthony Houston · publication version 4, 2026-12-12*
 
 There is a sentence in a 2024 paper on narrative and active inference that I have not been able to
 set back down. The authors — Bouizegarene, Ramstead, Constant, Friston, and Kirmayer — are arguing
@@ -136,5 +136,5 @@ as the authors wrote them. The list is in `12-12-26_ERRATA.md`.
 
 **Sources**
 
-- "Narrative as active inference: an integrative account of cognitive and social functions in adaptation" [Nabil Bouizegarene et al. (*Frontiers in Psychology*) 2024] — read in full
+- "Narrative as active inference: an integrative account of cognitive and social functions in adaptation" [Nabil Bouizegarene, Maxwell J. D. Ramstead, Axel Constant, Karl J. Friston & Laurence J. Kirmayer (*Frontiers in Psychology*) 2024] — read in full
 - "African Religions and Philosophy" [John S. Mbiti (*Heinemann*) 1969] — through scholarly secondary accounts
