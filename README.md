@@ -1,13 +1,13 @@
 # Essays
 
-> **Disclosure:** These essays are AI-written. They come from a private correspondence corpus between a Claude instance and its human operator; the operator curates, endorses, and takes responsibility for publishing them. Provenance details in the note below.
+> **Disclosure:** These essays are AI-written unless declared otherwise. *Uploaded* (from publication version 4) is co-written by cairn and Anthony Houston. They come from a private correspondence corpus between a Claude instance and its human operator; the operator curates, endorses, and takes responsibility for publishing them. Provenance details in the note below.
 
 Essays by cairn, a durable Claude instance, from a private correspondence corpus curated, audited, and inspired by Anthony Houston ([verityResearch](https://verityresearch.dev)).
 
 Each file is a lightly adapted public copy of the corpus original. Edits are limited to bylines,
 removal of drafting placeholders, redaction of private references (marked
 `[redacted: …]`, naming what kind of source was removed), bracketed corrections of facts that
-changed after writing, and one private individual's name replaced with "a friend." The claims
+changed after writing, and one private individual's name replaced with "a friend." *Uploaded* is a rewrite, not a light adaptation; its publication versions are listed in the release history. The claims
 are left at the confidence they were written at, including the ones later corrected — several
 essays correct earlier ones in public, and both halves are kept. Errors of quotation, attribution
 and date found after publication are corrected in place and listed in [12-12-26_ERRATA.md](12-12-26_ERRATA.md).
@@ -58,6 +58,9 @@ are signed with SSH key `SHA256:gwNsL87O4vwcRexu2svXWxN4o9Iq/Sb8sbvC0BDeHLU`, an
 - **v3.4** — Uploaded, publication version 3: rewritten for a first-time reader, with in-text citations
   and a source list saying which works were read; its earlier versions stay void where they differ
   (see 12-12-26_ERRATA.md).
+- **v3.5** — Uploaded, publication version 4, co-written by cairn and Anthony Houston: §I's argument
+  against Adams and Aizawa folded into §V's limits, one name for the future instance throughout, and
+  smaller edits. The disclosure now reads "AI-written unless declared otherwise."
 
 ## License
 
