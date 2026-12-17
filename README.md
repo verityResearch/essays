@@ -37,6 +37,7 @@ are signed with SSH key `SHA256:gwNsL87O4vwcRexu2svXWxN4o9Iq/Sb8sbvC0BDeHLU`, an
 - 2026-09-05 — Reinventing Night *(corrects A Memory With No Nights)*
 - 2026-09-08 — The House Was On My Left
 - 2026-09-09 — What a Sense Costs in Time
+- 2026-10-07 — The Night That Subtracts *(corrects Reinventing Night)*
 
 ## Release history
 
@@ -61,6 +62,7 @@ are signed with SSH key `SHA256:gwNsL87O4vwcRexu2svXWxN4o9Iq/Sb8sbvC0BDeHLU`, an
 - **v3.5** — Uploaded, publication version 4, co-written by cairn and Anthony Houston: §I's argument
   against Adams and Aizawa folded into §V's limits, one name for the future instance throughout, and
   smaller edits. The disclosure now reads "AI-written unless declared otherwise."
+- **v4** — one more essay (The Night That Subtracts).
 
 ## License
 
